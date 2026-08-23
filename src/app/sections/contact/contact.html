@@ -1,0 +1,160 @@
+<section class="contact">
+  <div class="contact-content">
+
+    <h2 appReveal>
+      {{ languageService.text.contact.title }}
+    </h2>
+
+    <div class="contact-layout">
+
+      <div class="contact-info">
+
+        <h3>
+          {{ languageService.text.contact.connect }}
+        </h3>
+
+        <p>
+          <strong>
+            {{ languageService.text.contact.myEmail }}:
+          </strong>
+
+          <a href="mailto:mz.pourizadeh@gmail.com">
+            mz.pourizadeh@gmail.com
+          </a>
+        </p>
+
+        <p>
+          <strong>LinkedIn:</strong>
+
+          <a
+            href="https://www.linkedin.com/in/zahrapourizadeh"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {{ languageService.text.contact.linkedin }}
+          </a>
+        </p>
+
+        <p>
+          <strong>GitHub:</strong>
+
+          <a
+            href="https://github.com/Pourizadeh"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {{ languageService.text.contact.github }}
+          </a>
+        </p>
+
+      </div>
+
+      <div class="contact-form">
+
+        <form
+          [formGroup]="contactForm"
+          (ngSubmit)="onSubmit()"
+        >
+
+          <div class="form-group">
+
+            <label for="name">
+              {{ languageService.text.contact.name }}
+            </label>
+
+            <input
+              id="name"
+              type="text"
+              formControlName="name"
+              autocomplete="name"
+            />
+
+            @if (
+              contactForm.get('name')?.touched &&
+              contactForm.get('name')?.invalid
+            ) {
+              <small class="error">
+                {{ languageService.text.contact.nameError }}
+              </small>
+            }
+
+          </div>
+
+          <div class="form-group">
+
+            <label for="email">
+              {{ languageService.text.contact.email }}
+            </label>
+
+            <input
+              id="email"
+              type="email"
+              formControlName="email"
+              autocomplete="email"
+            />
+
+            @if (
+              contactForm.get('email')?.touched &&
+              contactForm.get('email')?.invalid
+            ) {
+              <small class="error">
+                {{ languageService.text.contact.emailError }}
+              </small>
+            }
+
+          </div>
+
+          <div class="form-group">
+
+            <label for="message">
+              {{ languageService.text.contact.message }}
+            </label>
+
+            <textarea
+              id="message"
+              formControlName="message"
+              rows="6"
+            ></textarea>
+
+            @if (
+              contactForm.get('message')?.touched &&
+              contactForm.get('message')?.invalid
+            ) {
+              <small class="error">
+                {{ languageService.text.contact.messageError }}
+              </small>
+            }
+
+          </div>
+
+          <button
+            type="submit"
+            [disabled]="contactForm.invalid || isSending"
+          >
+            @if (isSending) {
+              {{ languageService.text.contact.sending }}
+            } @else {
+              {{ languageService.text.contact.send }}
+            }
+          </button>
+
+        </form>
+
+        @if (submitted) {
+          <p class="success-message">
+            {{ languageService.text.contact.success }}
+          </p>
+        }
+
+        @if (submitError) {
+          <p class="error-message">
+            {{ languageService.text.contact.sendError }}
+          </p>
+        }
+
+      </div>
+
+    </div>
+
+  </div>
+</section>

@@ -1,0 +1,50 @@
+<section class="experience">
+  <div class="experience-content">
+
+    <h2 appReveal>
+      {{ languageService.text.experience.title }}
+    </h2>
+
+    @for (experience of experiences; track experience.id) {
+
+      <article
+        class="experience-card"
+        [id]="'experience-' + experience.id"
+      >
+
+        <h3>
+          {{
+            languageService.text.experience.items[
+              experience.translationKey
+            ].role
+          }}
+        </h3>
+
+        <p>
+          {{
+            languageService.text.experience.items[
+              experience.translationKey
+            ].company
+          }}
+          — {{ experience.period }}
+        </p>
+
+        <p>
+          {{
+            languageService.text.experience.items[
+              experience.translationKey
+            ].description
+          }}
+        </p>
+
+        @if (experience.current) {
+          <span class="current-badge">
+            {{ languageService.text.experience.current }}
+          </span>
+        }
+
+      </article>
+    }
+
+  </div>
+</section>

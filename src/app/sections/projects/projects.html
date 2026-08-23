@@ -1,0 +1,55 @@
+<section class="projects">
+  <div class="projects-content">
+
+    <h2 appReveal>
+      {{ languageService.text.projects.title }}
+    </h2>
+
+    <div class="projects-grid">
+
+      @for (project of projects; track project.id) {
+
+        <article
+          class="project-card"
+          [id]="'project-' + project.id"
+        >
+
+          <h3>
+            {{
+              languageService.text.projects.items[
+                project.translationKey
+              ].title
+            }}
+          </h3>
+
+          <p>
+            {{
+              languageService.text.projects.items[
+                project.translationKey
+              ].description
+            }}
+          </p>
+
+          <div class="technologies">
+            @for (
+              technology of project.technologies;
+              track technology
+            ) {
+              <span>{{ technology }}</span>
+            }
+          </div>
+
+          <a
+            [href]="project.githubUrl"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {{ languageService.text.projects.github }}
+          </a>
+
+        </article>
+      }
+
+    </div>
+  </div>
+</section>

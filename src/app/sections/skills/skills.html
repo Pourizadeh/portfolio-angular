@@ -1,0 +1,52 @@
+<section class="skills">
+  <div class="skills-content">
+
+    <h2 appReveal>
+      {{ languageService.text.skills.title }}
+    </h2>
+
+    <div class="skills-list">
+      @for (skill of skills; track skill.name) {
+        <button
+          type="button"
+          class="skill-item"
+          [class.selected]="selectedSkill?.name === skill.name"
+          (click)="selectSkill(skill)"
+        >
+          {{ skill.name }}
+        </button>
+      }
+    </div>
+
+    @if (selectedSkill) {
+      <div class="skill-details">
+
+        <h3>{{ selectedSkill.name }}</h3>
+
+        <p>
+          {{ languageService.text.skills.use }}
+        </p>
+
+        <ul>
+          @for (usage of selectedSkill.usages; track usage.labelKey) {
+            <li>
+              <button
+                type="button"
+                class="usage-link"
+                (click)="goToUsage(usage)"
+              >
+                {{
+                  languageService.text.skills.usages[
+                    usage.labelKey
+                  ]
+                }}
+              </button>
+            </li>
+          }
+        </ul>
+
+      </div>
+    }
+
+  </div>
+</section>

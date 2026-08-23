@@ -1,0 +1,43 @@
+<section
+  class="hero"
+  (mousemove)="onMouseMove($event)"
+  [style.--mouse-x.%]="mouseX()"
+  [style.--mouse-y.%]="mouseY()"
+>
+  <div class="hero-content">
+
+    @if (languageService.language() === 'en') {
+      <p class="intro">Hello, I'm</p>
+      <h1 appReveal class="gradient-text">Zahra</h1>
+      <!--<h2>Software Developer</h2>-->
+
+      <p appReveal class="description">
+        I'm a Full-Stack Developer interested in building practical
+         and user-friendly applications. I enjoy working across both front-end and 
+         back-end development and turning ideas into real projects.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#projects" class="btn primary">View Projects</a>
+        <a href="#contact" class="btn secondary">Contact Me</a>
+        <a href="#experience" class="btn primary">View Experience</a>
+      </div>
+    } @else {
+      <p class="intro">Bonjour, je suis</p>
+      <h1 class="gradient-text">Zahra</h1>
+      <!--<h2>Développeuse logiciel</h2>-->
+
+      <p appReveal class="description">
+        Je suis développeuse Full-Stack et j’aime créer des applications utiles et simples à utiliser. Je m’intéresse aussi bien au front-end qu’au back-end, 
+        avec l’envie de transformer des idées en projets concrets.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#projects" class="btn primary">Voir mes projets</a>
+        <a href="#contact" class="btn secondary">Me contacter</a>
+        <a href="#experience" class="btn primary">Voir mes expériences</a>
+      </div>
+    }
+
+  </div>
+</section>

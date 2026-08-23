@@ -1,0 +1,50 @@
+.education {
+  padding: 5rem 2rem;
+}
+
+.education-content {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.education h2 {
+  font-size: 2.5rem;
+  margin-bottom: 2.5rem;
+  text-align: center;
+}
+
+.education-list {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.education-card {
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface);
+  color: var(--text);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.education-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.education-card h3 {
+  margin-top: 0;
+  margin-bottom: 0.7rem;
+}
+
+.school {
+  margin-bottom: 0.5rem;
+}
+
+.period {
+  opacity: 0.7;
+  font-size: 0.95rem;
+}

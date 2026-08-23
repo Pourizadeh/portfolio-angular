@@ -1,0 +1,81 @@
+<nav class="navbar">
+  <div class="navbar-container">
+
+    <a
+      href="#hero"
+      class="brand"
+      [class.active]="activeSection() === 'hero'"
+    >
+      Zahra POURIZADEH
+    </a>
+
+    <div class="nav-links">
+
+      <a
+        href="#about"
+        [class.active]="activeSection() === 'about'"
+      >
+        {{ languageService.text.navbar.about }}
+      </a>
+
+      <a
+        href="#skills"
+        [class.active]="activeSection() === 'skills'"
+      >
+        {{ languageService.text.navbar.skills }}
+      </a>
+
+      <a
+        href="#projects"
+        [class.active]="activeSection() === 'projects'"
+      >
+        {{ languageService.text.navbar.projects }}
+      </a>
+
+      <a
+        href="#experience"
+        [class.active]="activeSection() === 'experience'"
+      >
+        {{ languageService.text.navbar.experience }}
+      </a>
+
+      <a
+        href="#education"
+        [class.active]="activeSection() === 'education'"
+      >
+        {{ languageService.text.navbar.education }}
+      </a>
+
+      <a
+        href="#contact"
+        [class.active]="activeSection() === 'contact'"
+      >
+        {{ languageService.text.navbar.contact }}
+      </a>
+
+      <button
+        class="language-toggle"
+        type="button"
+        (click)="languageService.toggleLanguage()"
+        aria-label="Change language"
+      >
+        {{ languageService.language() === 'en' ? 'FR' : 'EN' }}
+      </button>
+
+      <button
+        class="theme-toggle"
+        type="button"
+        (click)="toggleTheme()"
+        aria-label="Toggle dark mode"
+      >
+        @if (isDarkMode()) {
+          ☀️
+        } @else {
+          🌙
+        }
+      </button>
+
+    </div>
+
+  </div>
+</nav>

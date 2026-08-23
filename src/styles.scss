@@ -1,1 +1,90 @@
-/* You can add global styles to this file, and also import other style files */
+:root {
+  --bg: #f8f9fa;
+  --surface: #ffffff;
+  --text: #222222;
+  --border: #e5e7eb;
+
+    --hero-bg: #eaf2ff;
+  --hero-text: #172033;
+  --hero-grid: rgba(30, 64, 175, 0.08);
+  --hero-glow: rgba(96, 165, 250, 0.35);
+}
+
+body.dark-theme {
+  --bg: #0f172a;
+  --surface: #111827;
+  --text: #f8fafc;
+  --border: #334155;
+
+    --hero-bg: #0b1020;
+  --hero-text: #ffffff;
+  --hero-grid: rgba(255, 255, 255, 0.04);
+  --hero-glow: rgba(120, 120, 255, 0.20);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+section {
+  scroll-margin-top: 80px;
+}
+.reveal {
+  opacity: 0;
+  transform: translateY(-60px);
+
+  transition:
+    opacity 0.9s ease,
+    transform 0.9s ease;
+}
+
+.reveal.reveal-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.usage-highlight {
+  animation: usagePulse 1.8s ease;
+}
+
+@keyframes usagePulse {
+  0% {
+    transform: translateY(0) scale(1);
+    border-color: var(--border);
+    box-shadow: 0 0 0 rgba(139, 92, 246, 0);
+  }
+
+  35% {
+    transform: translateY(-8px) scale(1.03);
+    border-color: #8b5cf6;
+    box-shadow:
+      0 0 0 2px rgba(139, 92, 246, 0.25),
+      0 0 28px rgba(139, 92, 246, 0.45);
+  }
+
+  65% {
+    transform: translateY(-4px) scale(1.015);
+    border-color: #ec4899;
+    box-shadow:
+      0 0 0 2px rgba(236, 72, 153, 0.18),
+      0 0 20px rgba(59, 130, 246, 0.35);
+  }
+
+  100% {
+    transform: translateY(0) scale(1);
+    border-color: var(--border);
+    box-shadow: 0 0 0 rgba(139, 92, 246, 0);
+  }
+}
