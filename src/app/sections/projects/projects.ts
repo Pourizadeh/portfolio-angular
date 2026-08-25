@@ -30,27 +30,27 @@ export class Projects {
       id: 'angular-portfolio',
       translationKey: 'angularPortfolio',
       technologies: ['Angular', 'TypeScript', 'SCSS'],
-      githubUrl: 'YOUR_GITHUB_URL',
+      githubUrl: 'https://github.com/Pourizadeh/Pourizadeh.github.io',
     },
 
     {
       id: 'Sql-NoSql',
       translationKey: 'sqlNoSql',
       technologies: ['PostgreSQL', 'MongoDB'],
-      githubUrl: 'YOUR_GITHUB_URL',
+      githubUrl: 'github.com/Pourizadeh',
     },
 
     {
       id: 'Data-Warehouse',
       translationKey: 'dataWarehouse',
       technologies: ['PostgreSQL', 'Power BI'],
-      githubUrl: 'YOUR_GITHUB_URL',
+      githubUrl: 'github.com/Pourizadeh',
     },
     {
       id: 'Exam-Application',
       translationKey: 'examApplication',
       technologies: ['Java', 'Android', 'PHP'],
-      githubUrl: 'YOUR_GITHUB_URL',
+      githubUrl: 'https://github.com/Pourizadeh/Exam-Android-Application_Java',
     },
 
   ];
