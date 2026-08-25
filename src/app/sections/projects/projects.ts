@@ -37,14 +37,14 @@ export class Projects {
       id: 'Sql-NoSql',
       translationKey: 'sqlNoSql',
       technologies: ['PostgreSQL', 'MongoDB'],
-      githubUrl: 'github.com/Pourizadeh',
+      githubUrl: 'https://github.com/Pourizadeh',
     },
 
     {
       id: 'Data-Warehouse',
       translationKey: 'dataWarehouse',
       technologies: ['PostgreSQL', 'Power BI'],
-      githubUrl: 'github.com/Pourizadeh',
+      githubUrl: 'https://github.com/Pourizadeh',
     },
     {
       id: 'Exam-Application',
