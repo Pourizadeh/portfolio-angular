@@ -13,7 +13,9 @@ export class Language {
             experience: 'Experience',
             education: 'Education',
             contact: 'Contact',
-},
+},      hero:{
+            downloadCv: 'Download CV',
+        },
       about: {
         title: 'About Me',
         description:
@@ -24,6 +26,7 @@ export class Language {
 
       skills: {
         title: 'Skills',
+        hint: 'Click a skill to see where I’ve used it.',
         use: 'Used in:',
 
         usages: {
@@ -159,7 +162,10 @@ export class Language {
             education: 'Formation',
             contact: 'Contact',
 },
-
+        hero:{
+            downloadCv: 'Télécharger mon CV',
+        },
+            
       about: {
         title: 'À propos de moi',
         description:
@@ -170,6 +176,7 @@ export class Language {
 
       skills: {
         title: 'Compétences',
+        hint: 'Cliquez sur une compétence pour voir où je l’ai utilisée.',
         use: 'Utilisé dans :',
 
         usages: {

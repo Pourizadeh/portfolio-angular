@@ -4,7 +4,9 @@
     <h2 appReveal>
       {{ languageService.text.skills.title }}
     </h2>
-
+    <p class="skills-hint">
+      {{ languageService.text.skills.hint }}
+    </p>
     <div class="skills-list">
       @for (skill of skills; track skill.name) {
         <button
